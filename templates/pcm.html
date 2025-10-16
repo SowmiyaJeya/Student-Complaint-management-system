@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="{%  static 'css/pcmss.css' %}">
+</head>
+<body>
+	<div class="login-box">
+  <h2>STUDENT COMPLAINT MANAGEMENT SYSTEM</h2>
+  <form method="post">
+      {% csrf_token %}
+    <div class="user-box">
+      <input type="text" name="name" required="" value="{{ data }}" disabled style="color: black">
+    </div>
+    <div class="user-box">
+      <input type="text" name="mobno" required="">
+      <label>Mobile Number</label>
+    </div>
+    <div class="user-box">
+      <input type="text" name="comcat" required="">
+      <label>Complaint Category</label>
+    </div>
+    <!-- <div class="user-box">
+      <input type="datetime-local" name="comdt" required="">
+      <label style="padding: 10px 0; position: static;">Complaint Date & Time</label>
+    </div> -->
+     <div class="user-box">
+      <label style="padding: 10px 0; position: static;">Complaint Description</label>
+      <input type="text" name="comdis" required="">
+  
+    </div>
+    <!-- <div class="user-box">
+     
+      <select >
+        <option value="gandhipuram">gandhipuram</option>
+        <option value="ganapathy">ganapathy</option>
+        <option value="saravanampatti">saravanampatti</option>
+        <option value="hopes">hopes</option>
+        <option value="vadavalli">vadavalli</option>
+        <option value="ramanathapuram">ramanathapuram</option>
+        <option value="peelamedu">peelamedu</option>
+        <option value="ukkadam">ukkadam</option>
+        <option value="townhall">townhall</option>
+      </select>
+      <label style="padding: 10px 0; position: static;">Complaint Discription</label>
+    </div> -->
+    <a href="#">
+        <button style="background: transparent;">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      Submit
+        </button>
+    </a>
+  </form>
+</div>
+</body>
+</html>
